@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="./css/fonts.css">
+    <link rel="stylesheet" href="./css/welcome.css">
+    <title>Welcome</title>
+  </head>
+  <body style="display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0;">
+
+    <!-- Скрытый рекламный блок, но крестик остаётся СЛЕВА -->
+    <div id="ad" style="position: absolute; top: 0; left: 0; z-index: 100; background: transparent;">
+      <iframe id="Example2" frameborder="0" scrolling="no" marginheight="0" marginwidth="0" sandbox="allow-scripts" style="display: none;"></iframe>
+      <div id="close-button" style="cursor: pointer; color: #333; font-size: 24px; padding: 10px; -webkit-app-region: no-drag;">&#10005;</div>
+    </div>
+
+    <!-- Перетаскивание окна -->
+    <div id="drag-handle" style="position: absolute; top: 0; left: 0; width: 100%; height: 20px; -webkit-app-region: drag; z-index: 1;"></div>
+
+    <div id="content" style="display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; width: 100%; max-width: 600px; z-index: 10;">
+      <div class="title">
+        <div class="logo">
+          <img src='./img/logoicon.png' draggable="false">
+        </div>
+        <div class="text">
+          <div>WONDER UNIT //<span data-js='version-number'></span></div>
+          <h1>Storyboarder</h1>
+          <div></div>
+        </div>
+      </div>
+      <div class="recent-container">
+        <span class="recent"></span>
+        <div id="recent">
+          <div id="welcome">
+            <p id="welcome-line-1">Storyboarder simply allows you to visually board your stories as fast as you possibly can.</p>
+
+            <p id="welcome-line-2">Either work from a written story, or create a completely new board file. Create a board, draw in it, create a board, draw in it, and start to see your story come to life. You can also print out worksheets, draw on them, and easily import them.</p>
+
+            <p id="welcome-line-3">Let's get started...</p>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Кнопки: первая скрыта, остальные по центру -->
+      <div class="button-grid" style="display: flex; justify-content: center; gap: 10px;">
+        <div class="button blue" id="getting-started" style="display: none;">Getting started…</div>
+        <div class="button blue" id="open-storyboard">Open…</div>
+        <div class="button blue" id="new-storyboard">Create New Storyboard…</div>
+      </div>
+      
+    </div>
+  </body>
+  <script>
+    require('./js/window/welcome-window')
+  </script>
+</html>
