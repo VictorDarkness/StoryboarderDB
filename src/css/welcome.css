@@ -12,7 +12,7 @@ body {
 }
 
 body {
-  background: rgb(229,229,229);
+  background: rgb(180,50,50);
   user-select: none;
   -webkit-user-select: none;
   cursor:default;
@@ -49,7 +49,7 @@ iframe {
   margin:  40px 0 0 40px;
   display: flex;
   flex-direction: row;
-  color: #3A3A3A;
+  color: #CCCCCC;
 }
 
 .logo img {
@@ -78,7 +78,7 @@ iframe {
 }
 
 .button {
-  background: rgb(200,200,200);
+  background: rgb(80,80,80);
   position: relative;
   bottom: 0;
   transition: 300ms background;
@@ -101,7 +101,7 @@ iframe {
 }
 
 .button.grey:hover {
-  background: rgb(210,210,210);
+  background: rgb(100,100,100);
 }
 
 .button-grid {
@@ -127,7 +127,7 @@ iframe {
   display: block;
   font-size: 15px;
   opacity: 0.5;
-  color: #3A3A3A;
+  color: #CCCCCC;
   margin: 15px 40px 5px 40px;
   text-transform: uppercase;
 }
@@ -149,17 +149,17 @@ iframe {
   width: 100%;
   height: 40px;
   bottom: 0;
-  background: linear-gradient(to bottom, rgba(230,230,230,0.0) 0%, rgba(230,230,230,1.0) 100%);
+  background: linear-gradient(to bottom, rgba(180,50,50,0.0) 0%, rgba(180,50,50,1.0) 100%);
   pointer-events: none;
 }
 
 .recent-item {
-  background: rgba(100,100,100,0.05);
+  background: rgba(150,150,150,0.05);
   display: flex;
   flex-direction: row;
   width: 600px;
   padding: 10px 0;
-  color: rgba(0,0,0,0.4);
+  color: rgba(255,255,255,0.7);
   font-size: 13px;
 }
 
@@ -189,7 +189,7 @@ iframe {
 }
 
 h2 {
-  color: rgba(0,0,0,0.8);
+  color: rgba(255,255,255,0.9);
   margin: 0;
   font-weight: 600;
   font-size: 23px;
@@ -197,7 +197,7 @@ h2 {
 }
 
 #welcome {
-  color: black;
+  color: white;
   margin: 0 40px;
   font-size: 21px;
   font-weight: 100;
@@ -208,7 +208,7 @@ h2 {
 }
 
 #new-window {
-  color: #3A3A3A;
+  color: #CCCCCC;
   padding: 30px;
 }
 
